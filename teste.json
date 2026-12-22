@@ -1,9 +1,9 @@
 [
   {
-    "uid": "jornal-do-matha-teste-minimo-001",
-    "updateDate": "2026-08-13T09:10:00Z",
+    "uid": "jornal-do-matha-teste-publicacao-direta-20261221-01",
+    "updateDate": "2026-12-22T02:01:53Z",
     "titleText": "Jornal do Matha Teste",
-    "mainText": "Teste do Jornal do Matha. Se você está ouvindo isto, o feed mínimo está funcionando.",
+    "mainText": "Atenção, teste técnico da redação do Jornal do Matha. Esta edição de teste foi publicada diretamente pelo ChatGPT no GitHub, sem executar o workflow manual. Se você está ouvindo isto, a publicação direta chegou ao feed.",
     "redirectionUrl": "https://mathaeuscomercial-netizen.github.io/jornal-do-matha/"
   }
 ]
